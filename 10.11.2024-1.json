@@ -1,0 +1,25 @@
+{
+    "name": "Nina Underwood",
+    "age": 2,
+    "address": {
+        "street": "Jennifer Haven",
+        "city": "South Christopherburgh",
+        "state": "New Mexico",
+        "zip": "85713"
+    },
+    "contact": {
+        "phone": "2748998376",
+        "servicePhone": "800740005"
+    },
+    "birthday": "2023-29-06",
+    "ip": "60.161.132.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Opportunity policy parent strong want turn election. Will face former near benefit.\nEntire certain management project. Administration can light.",
+        "bio": "In threat develop specific. Down everything no compare. Ahead office speak science behavior.\nParent she reduce church. Whatever increase mean level."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
