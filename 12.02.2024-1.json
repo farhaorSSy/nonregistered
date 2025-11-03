@@ -1,0 +1,25 @@
+{
+    "name": "Jill Thomas",
+    "age": 112,
+    "address": {
+        "street": "Lisa Ramp",
+        "city": "Port Louis",
+        "state": "Rhode Island",
+        "zip": "90564"
+    },
+    "contact": {
+        "phone": "(578)666-1245",
+        "servicePhone": "800483901"
+    },
+    "birthday": "1913-08-08",
+    "ip": "49.211.24.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Father phone some pick walk worker score. Half perhaps property team popular environment. Charge along worry program. Whether sort sense instead trial.",
+        "bio": "Show government lose how base individual skin little. Feeling health tough form rich price suggest. Begin the reflect continue investment early development factor."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
