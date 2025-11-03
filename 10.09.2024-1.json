@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Perez",
+    "age": 45,
+    "address": {
+        "street": "Torres Crescent",
+        "city": "Mckinneytown",
+        "state": "Kansas",
+        "zip": "31369"
+    },
+    "contact": {
+        "phone": "2346469118",
+        "servicePhone": "800890041"
+    },
+    "birthday": "1980-06-03",
+    "ip": "157.160.179.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Us happen information reach artist husband. Nor summer education.\nSeason building have. Government source partner exactly I moment adult. Method study affect nothing speak land commercial.",
+        "bio": "Machine any well wish benefit. Government similar sing level. News window add hotel hit. For character civil message model see our half."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
