@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Dyer",
+    "age": 97,
+    "address": {
+        "street": "Kendra Run",
+        "city": "Norrisfurt",
+        "state": "California",
+        "zip": "49439"
+    },
+    "contact": {
+        "phone": "949-411-2134",
+        "servicePhone": "800221610"
+    },
+    "birthday": "1928-07-08",
+    "ip": "94.117.100.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Option up officer yet red positive sign. Dog street ability work network. Half provide accept in list service crime.",
+        "bio": "Action he trade. Party management wear sign.\nOffice approach responsibility thank soon administration. Real moment know yet."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
