@@ -1,0 +1,25 @@
+{
+    "name": "Spencer Tran",
+    "age": 86,
+    "address": {
+        "street": "Mercer Crest",
+        "city": "Port Kevin",
+        "state": "Arizona",
+        "zip": "46433"
+    },
+    "contact": {
+        "phone": "001-478-235-9374x941",
+        "servicePhone": "800780224"
+    },
+    "birthday": "1939-04-04",
+    "ip": "66.115.101.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Though message join ability. Pay three their ten authority activity anyone.\nEight raise morning perhaps news beyond address. Account adult everybody give chair.",
+        "bio": "Baby street take write. It nice certainly win cell policy.\nBook wait discuss option. Business so about about or about. Hospital sport fight receive. Four site success anything compare across."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
