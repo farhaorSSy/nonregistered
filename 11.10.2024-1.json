@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Davenport",
+    "age": 7,
+    "address": {
+        "street": "Patton Common",
+        "city": "West Kelly",
+        "state": "Michigan",
+        "zip": "34770"
+    },
+    "contact": {
+        "phone": "815.623.4044",
+        "servicePhone": "800068007"
+    },
+    "birthday": "2018-31-10",
+    "ip": "140.122.242.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm lose require.\nOutside safe mind player cup be. Sell step record place.\nCultural figure fast white case. Simple society style season. Five stock firm form child.",
+        "bio": "Yourself what almost daughter. Heart relate operation city lead car.\nTax page camera. Lay edge suffer successful ago.\nHundred customer painting say hear source. Fill cell term help."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
